@@ -1,0 +1,14 @@
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\bin\Debug\net9.0\Traiter les données.exe
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\bin\Debug\net9.0\Traiter les données.deps.json
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\bin\Debug\net9.0\Traiter les données.runtimeconfig.json
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\bin\Debug\net9.0\Traiter les données.dll
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\bin\Debug\net9.0\Traiter les données.pdb
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\obj\Debug\net9.0\Traiter les données.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\obj\Debug\net9.0\Traiter les données.AssemblyInfoInputs.cache
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\obj\Debug\net9.0\Traiter les données.AssemblyInfo.cs
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\obj\Debug\net9.0\Traiter les données.csproj.CoreCompileInputs.cache
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\obj\Debug\net9.0\Traiter les données.dll
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\obj\Debug\net9.0\refint\Traiter les données.dll
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\obj\Debug\net9.0\Traiter les données.pdb
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\obj\Debug\net9.0\Traiter les données.genruntimeconfig.cache
+C:\Users\Vladimir\RiderProjects\Traiter les données\Traiter les données\obj\Debug\net9.0\ref\Traiter les données.dll
